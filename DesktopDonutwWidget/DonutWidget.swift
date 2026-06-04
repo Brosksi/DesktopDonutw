@@ -2,8 +2,6 @@ import WidgetKit
 import SwiftUI
 import AppKit
 
-// MARK: - Timeline Entry
-
 struct DonutEntry: TimelineEntry {
     let date: Date
     let A: Double
@@ -15,23 +13,20 @@ struct DonutEntry: TimelineEntry {
     let dsk: String
     let netDown: String
     let netUp: String
-    let screenHours: [Double]
 }
-
-// MARK: - Timeline Provider
 
 struct DonutProvider: TimelineProvider {
     func placeholder(in context: Context) -> DonutEntry {
         DonutEntry(date: Date(), A: 0, B: 0, isTorus: true,
                    cpu: "CPU —", mem: "MEM —", gpu: "GPU —", dsk: "DSK —",
-                   netDown: "0", netUp: "0", screenHours: [])
+                   netDown: "0", netUp: "0")
     }
 
     func getSnapshot(in context: Context, completion: @escaping (DonutEntry) -> Void) {
         let s = fetchStats()
         completion(DonutEntry(date: Date(), A: 0, B: 0, isTorus: true,
-                              cpu: s.cpu, mem: s.mem, gpu: s.gpu, dsk: s.dsk,
-                              netDown: s.down, netUp: s.up, screenHours: fetchScreenHours()))
+                               cpu: s.cpu, mem: s.mem, gpu: s.gpu, dsk: s.dsk,
+                               netDown: s.down, netUp: s.up))
     }
 
     func getTimeline(in context: Context, completion: @escaping (Timeline<DonutEntry>) -> Void) {
@@ -41,13 +36,12 @@ struct DonutProvider: TimelineProvider {
         let isTorus = Calendar.current.component(.minute, from: now) % 2 == 0
 
         let s = fetchStats()
-        let screen = fetchScreenHours()
 
         for i in 0..<20 {
             let entryDate = Calendar.current.date(byAdding: .second, value: i * 3, to: now)!
             entries.append(DonutEntry(date: entryDate, A: A, B: B, isTorus: isTorus,
-                                      cpu: s.cpu, mem: s.mem, gpu: s.gpu, dsk: s.dsk,
-                                      netDown: s.down, netUp: s.up, screenHours: screen))
+                                       cpu: s.cpu, mem: s.mem, gpu: s.gpu, dsk: s.dsk,
+                                       netDown: s.down, netUp: s.up))
             A += 0.08
             B += 0.04
         }
@@ -64,7 +58,6 @@ struct DonutProvider: TimelineProvider {
         var downStr = "0 KB/s"
         var upStr = "0 KB/s"
 
-        // CPU
         var infoCount = UInt32(CPU_STATE_MAX)
         var info = host_cpu_load_info_data_t()
         let host = mach_host_self()
@@ -82,7 +75,6 @@ struct DonutProvider: TimelineProvider {
             }
         }
 
-        // MEM
         var vmStats = vm_statistics64_data_t()
         var vmCount = UInt32(MemoryLayout<vm_statistics64_data_t>.stride / MemoryLayout<integer_t>.stride)
         let kr2 = withUnsafeMutablePointer(to: &vmStats) {
@@ -103,7 +95,6 @@ struct DonutProvider: TimelineProvider {
 
         gpuStr = "GPU Apple"
 
-        // DSK
         if let attrs = try? FileManager.default.attributesOfFileSystem(forPath: "/") {
             if let total = attrs[.systemSize] as? NSNumber, let free = attrs[.systemFreeSize] as? NSNumber {
                 let usedGB = (total.uint64Value - free.uint64Value) / 1_073_741_824
@@ -113,7 +104,6 @@ struct DonutProvider: TimelineProvider {
             }
         }
 
-        // NET
         var ifaddr: UnsafeMutablePointer<ifaddrs>?
         if getifaddrs(&ifaddr) == 0, let start = ifaddr {
             var totalBytes: UInt64 = 0
@@ -143,14 +133,7 @@ struct DonutProvider: TimelineProvider {
 
         return (cpuStr, memStr, gpuStr, dskStr, downStr, upStr)
     }
-
-    private func fetchScreenHours() -> [Double] {
-        // Simplified: return placeholder
-        return []
-    }
 }
-
-// MARK: - Widget Views
 
 struct DonutWidgetEntryView: View {
     var entry: DonutEntry
@@ -211,8 +194,6 @@ struct DonutWidgetEntryView: View {
     }
 }
 
-// MARK: - Widget Configuration
-
 @main struct DonutWidget: Widget {
     let kind = "com.divayagarwal.DesktopDonutw.donut"
 
@@ -225,8 +206,6 @@ struct DonutWidgetEntryView: View {
         .supportedFamilies([.systemSmall, .systemMedium])
     }
 }
-
-// MARK: - Shape Renderers
 
 func renderShape(A: Double, B: Double, isTorus: Bool, sw: Int, sh: Int, fontSize: Double) -> String {
     if isTorus {
