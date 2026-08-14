@@ -1,0 +1,687 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		00DC0C492FCA0A5F00672C13 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 00DC0C322FCA0A5D00672C13 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 00DC0C392FCA0A5D00672C13;
+			remoteInfo = DesktopDonutw;
+		};
+		00DC0C532FCA0A5F00672C13 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 00DC0C322FCA0A5D00672C13 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 00DC0C392FCA0A5D00672C13;
+			remoteInfo = DesktopDonutw;
+		};
+		00DC0C6F2FCA0A5F00672C13 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 00DC0C322FCA0A5D00672C13 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 00DC0C672FCA0A5F00672C13;
+			remoteInfo = DesktopDonutwWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXBuildFile section */
+		00DC0C712FCA0A5F00672C13 /* DesktopDonutwWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 00DC0C652FCA0A5F00672C13 /* DesktopDonutwWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		00DC0C732FCA0A5F00672C13 /* DonutWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00DC0C742FCA0A5F00672C13 /* DonutWidget.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		00DC0C722FCA0A5F00672C13 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				00DC0C712FCA0A5F00672C13 /* DesktopDonutwWidget.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		00DC0C3A2FCA0A5D00672C13 /* DesktopDonutw.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DesktopDonutw.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		00DC0C482FCA0A5F00672C13 /* DesktopDonutwTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DesktopDonutwTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		00DC0C522FCA0A5F00672C13 /* DesktopDonutwUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DesktopDonutwUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		00DC0C652FCA0A5F00672C13 /* DesktopDonutwWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = DesktopDonutwWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		00DC0C742FCA0A5F00672C13 /* DonutWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DonutWidget.swift; sourceTree = "<group>"; };
+		00DC0C752FCA0A5F00672C13 /* DesktopDonutwWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = DesktopDonutwWidget.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		00DC0C3C2FCA0A5D00672C13 /* DesktopDonutw */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DesktopDonutw;
+			sourceTree = "<group>";
+		};
+		00DC0C4B2FCA0A5F00672C13 /* DesktopDonutwTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DesktopDonutwTests;
+			sourceTree = "<group>";
+		};
+		00DC0C552FCA0A5F00672C13 /* DesktopDonutwUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DesktopDonutwUITests;
+			sourceTree = "<group>";
+		};
+		00DC0C662FCA0A5F00672C13 /* DesktopDonutwWidget */ = {
+			isa = PBXGroup;
+			children = (
+				00DC0C742FCA0A5F00672C13 /* DonutWidget.swift */,
+				00DC0C752FCA0A5F00672C13 /* DesktopDonutwWidget.entitlements */,
+			);
+			path = DesktopDonutwWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		00DC0C372FCA0A5D00672C13 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00DC0C452FCA0A5F00672C13 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00DC0C4F2FCA0A5F00672C13 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00DC0C312FCA0A5D00672C13 = {
+			isa = PBXGroup;
+			children = (
+				00DC0C3C2FCA0A5D00672C13 /* DesktopDonutw */,
+				00DC0C4B2FCA0A5F00672C13 /* DesktopDonutwTests */,
+				00DC0C552FCA0A5F00672C13 /* DesktopDonutwUITests */,
+				00DC0C662FCA0A5F00672C13 /* DesktopDonutwWidget */,
+				00DC0C3B2FCA0A5D00672C13 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+			00DC0C3B2FCA0A5D00672C13 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				00DC0C3A2FCA0A5D00672C13 /* DesktopDonutw.app */,
+				00DC0C482FCA0A5F00672C13 /* DesktopDonutwTests.xctest */,
+				00DC0C522FCA0A5F00672C13 /* DesktopDonutwUITests.xctest */,
+				00DC0C652FCA0A5F00672C13 /* DesktopDonutwWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXSourcesBuildPhase section */
+		00DC0C682FCA0A5F00672C13 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00DC0C732FCA0A5F00672C13 /* DonutWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		00DC0C392FCA0A5D00672C13 /* DesktopDonutw */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00DC0C5C2FCA0A5F00672C13 /* Build configuration list for PBXNativeTarget "DesktopDonutw" */;
+			buildPhases = (
+				00DC0C362FCA0A5D00672C13 /* Sources */,
+				00DC0C372FCA0A5D00672C13 /* Frameworks */,
+				00DC0C382FCA0A5D00672C13 /* Resources */,
+				00DC0C722FCA0A5F00672C13 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				00DC0C6E2FCA0A5F00672C13 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				00DC0C3C2FCA0A5D00672C13 /* DesktopDonutw */,
+			);
+			name = DesktopDonutw;
+			packageProductDependencies = (
+			);
+			productName = DesktopDonutw;
+			productReference = 00DC0C3A2FCA0A5D00672C13 /* DesktopDonutw.app */;
+			productType = "com.apple.product-type.application";
+		};
+		00DC0C472FCA0A5F00672C13 /* DesktopDonutwTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00DC0C5F2FCA0A5F00672C13 /* Build configuration list for PBXNativeTarget "DesktopDonutwTests" */;
+			buildPhases = (
+				00DC0C442FCA0A5F00672C13 /* Sources */,
+				00DC0C452FCA0A5F00672C13 /* Frameworks */,
+				00DC0C462FCA0A5F00672C13 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				00DC0C4A2FCA0A5F00672C13 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				00DC0C4B2FCA0A5F00672C13 /* DesktopDonutwTests */,
+			);
+			name = DesktopDonutwTests;
+			packageProductDependencies = (
+			);
+			productName = DesktopDonutwTests;
+			productReference = 00DC0C482FCA0A5F00672C13 /* DesktopDonutwTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		00DC0C512FCA0A5F00672C13 /* DesktopDonutwUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00DC0C622FCA0A5F00672C13 /* Build configuration list for PBXNativeTarget "DesktopDonutwUITests" */;
+			buildPhases = (
+				00DC0C4E2FCA0A5F00672C13 /* Sources */,
+				00DC0C4F2FCA0A5F00672C13 /* Frameworks */,
+				00DC0C502FCA0A5F00672C13 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				00DC0C542FCA0A5F00672C13 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				00DC0C552FCA0A5F00672C13 /* DesktopDonutwUITests */,
+			);
+			name = DesktopDonutwUITests;
+			packageProductDependencies = (
+			);
+			productName = DesktopDonutwUITests;
+			productReference = 00DC0C522FCA0A5F00672C13 /* DesktopDonutwUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		00DC0C672FCA0A5F00672C13 /* DesktopDonutwWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00DC0C6B2FCA0A5F00672C13 /* Build configuration list for PBXNativeTarget "DesktopDonutwWidget" */;
+			buildPhases = (
+				00DC0C682FCA0A5F00672C13 /* Sources */,
+				00DC0C692FCA0A5F00672C13 /* Frameworks */,
+				00DC0C6A2FCA0A5F00672C13 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DesktopDonutwWidget;
+			packageProductDependencies = (
+			);
+			productName = DesktopDonutwWidget;
+			productReference = 00DC0C652FCA0A5F00672C13 /* DesktopDonutwWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		00DC0C322FCA0A5D00672C13 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					00DC0C392FCA0A5D00672C13 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					00DC0C472FCA0A5F00672C13 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 00DC0C392FCA0A5D00672C13;
+					};
+					00DC0C512FCA0A5F00672C13 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 00DC0C392FCA0A5D00672C13;
+					};
+					00DC0C672FCA0A5F00672C13 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+				};
+			};
+			buildConfigurationList = 00DC0C352FCA0A5D00672C13 /* Build configuration list for PBXProject "DesktopDonutw" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 00DC0C312FCA0A5D00672C13;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 00DC0C3B2FCA0A5D00672C13 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				00DC0C392FCA0A5D00672C13 /* DesktopDonutw */,
+				00DC0C472FCA0A5F00672C13 /* DesktopDonutwTests */,
+				00DC0C512FCA0A5F00672C13 /* DesktopDonutwUITests */,
+				00DC0C672FCA0A5F00672C13 /* DesktopDonutwWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		00DC0C382FCA0A5D00672C13 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00DC0C462FCA0A5F00672C13 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00DC0C502FCA0A5F00672C13 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		00DC0C362FCA0A5D00672C13 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00DC0C442FCA0A5F00672C13 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00DC0C4E2FCA0A5F00672C13 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		00DC0C4A2FCA0A5F00672C13 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 00DC0C392FCA0A5D00672C13 /* DesktopDonutw */;
+			targetProxy = 00DC0C492FCA0A5F00672C13 /* PBXContainerItemProxy */;
+		};
+		00DC0C542FCA0A5F00672C13 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 00DC0C392FCA0A5D00672C13 /* DesktopDonutw */;
+			targetProxy = 00DC0C532FCA0A5F00672C13 /* PBXContainerItemProxy */;
+		};
+		00DC0C6E2FCA0A5F00672C13 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 00DC0C672FCA0A5F00672C13 /* DesktopDonutwWidget */;
+			targetProxy = 00DC0C6F2FCA0A5F00672C13 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		00DC0C5A2FCA0A5F00672C13 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+SDKROOT = macosx;
+			SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+			SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		00DC0C5B2FCA0A5F00672C13 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		00DC0C5D2FCA0A5F00672C13 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.divayagarwal.DesktopDonutw;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		00DC0C5E2FCA0A5F00672C13 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = DesktopDonutw/DesktopDonutw.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.divayagarwal.DesktopDonutw;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		00DC0C602FCA0A5F00672C13 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.divayagarwal.DesktopDonutwTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DesktopDonutw.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DesktopDonutw";
+			};
+			name = Debug;
+		};
+		00DC0C612FCA0A5F00672C13 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.divayagarwal.DesktopDonutwTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DesktopDonutw.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DesktopDonutw";
+			};
+			name = Release;
+		};
+		00DC0C632FCA0A5F00672C13 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.divayagarwal.DesktopDonutwUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = DesktopDonutw;
+			};
+			name = Debug;
+		};
+		00DC0C642FCA0A5F00672C13 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.divayagarwal.DesktopDonutwUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = DesktopDonutw;
+			};
+			name = Release;
+		};
+		00DC0C6C2FCA0A5F00672C13 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = DesktopDonutwWidget/DesktopDonutwWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DesktopDonutwWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Spinning Donut";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.divayagarwal.DesktopDonutw.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		00DC0C6D2FCA0A5F00672C13 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = DesktopDonutwWidget/DesktopDonutwWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DesktopDonutwWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Spinning Donut";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.divayagarwal.DesktopDonutw.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00DC0C352FCA0A5D00672C13 /* Build configuration list for PBXProject "DesktopDonutw" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00DC0C5A2FCA0A5F00672C13 /* Debug */,
+				00DC0C5B2FCA0A5F00672C13 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00DC0C5C2FCA0A5F00672C13 /* Build configuration list for PBXNativeTarget "DesktopDonutw" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00DC0C5D2FCA0A5F00672C13 /* Debug */,
+				00DC0C5E2FCA0A5F00672C13 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00DC0C5F2FCA0A5F00672C13 /* Build configuration list for PBXNativeTarget "DesktopDonutwTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00DC0C602FCA0A5F00672C13 /* Debug */,
+				00DC0C612FCA0A5F00672C13 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00DC0C622FCA0A5F00672C13 /* Build configuration list for PBXNativeTarget "DesktopDonutwUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00DC0C632FCA0A5F00672C13 /* Debug */,
+				00DC0C642FCA0A5F00672C13 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00DC0C6B2FCA0A5F00672C13 /* Build configuration list for PBXNativeTarget "DesktopDonutwWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00DC0C6C2FCA0A5F00672C13 /* Debug */,
+				00DC0C6D2FCA0A5F00672C13 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 00DC0C322FCA0A5D00672C13 /* Project object */;
+}
