@@ -13,7 +13,6 @@ class NetworkMonitor {
     private var lastSample = Date()
     private var warmedUp = false
 
-    /// Record baseline without returning speed
     func warmup() {
         let (rx, tx) = sampleBytes()
         prevRx = rx

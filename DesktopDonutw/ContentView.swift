@@ -132,7 +132,6 @@ private let statsTimer  = Timer.publish(every: 1, on: .main, in: .common).autoco
                 .position(x: showStats ? 180 : 280, y: 135)
                 .allowsHitTesting(false)
 
-            // System info
             if showStats {
                 Text(statsText)
                     .font(.system(size: 9, design: .monospaced))
@@ -144,7 +143,6 @@ private let statsTimer  = Timer.publish(every: 1, on: .main, in: .common).autoco
                     .transition(.opacity)
                     .allowsHitTesting(false)
 
-            // Network graph
                 NetworkGraph(history: networkHistory)
                     .transition(.opacity)
                     .position(x: 410, y: 50)
@@ -211,8 +209,6 @@ private let statsTimer  = Timer.publish(every: 1, on: .main, in: .common).autoco
     }
 }
 
-// ── Render: Torus ───────────────────────────────────────────
-
 func renderTorus(A: Double, B: Double, headphones: Bool = false) -> String {
     let sw = 50, sh = 25
     let r = 5.0, R = 10.0, K1 = 50.0
@@ -266,8 +262,6 @@ func renderTorus(A: Double, B: Double, headphones: Bool = false) -> String {
     if headphones { renderHeadphones3D(into: &chars, zbuf: &zbuf, A: A, B: B, sw: sw, sh: sh, K1: K1, K2: K2) }
     return chars.map { String($0) }.joined(separator: "\n")
 }
-
-// ── Render: Saddle ──────────────────────────────────────────
 
 func renderSaddle(A: Double, B: Double, headphones: Bool = false) -> String {
     let sw = 50, sh = 25

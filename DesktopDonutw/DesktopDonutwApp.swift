@@ -88,7 +88,6 @@ class AppDelegate: NSObject, NSApplicationDelegate {
             }
         }
 
-        // Auto-save position on move
         NotificationCenter.default.addObserver(forName: NSWindow.didMoveNotification, object: w, queue: .main) { _ in
             let f = w.frame
             UserDefaults.standard.set(Double(f.origin.x), forKey: "widget_x")
@@ -98,7 +97,6 @@ class AppDelegate: NSObject, NSApplicationDelegate {
     }
 }
 
-/// Hooks into the SwiftUI view lifecycle to configure the NSWindow.
 struct WindowConfigurer: NSViewRepresentable {
     func makeNSView(context: Context) -> NSView {
         let v = NSView()
